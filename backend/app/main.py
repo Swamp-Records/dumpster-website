@@ -88,3 +88,4 @@ def get_shows():
             upcoming_events.append(event)
 
     return upcoming_events
+# bs commit
